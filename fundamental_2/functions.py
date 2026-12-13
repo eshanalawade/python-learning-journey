@@ -13,3 +13,4 @@ def sum(a,b=1):
     print("sum is :",s)
 
 sum(2)
+sum(2,6)
