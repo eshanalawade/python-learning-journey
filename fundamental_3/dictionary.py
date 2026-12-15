@@ -1,4 +1,5 @@
 #creating dictionary
+#mutable ,keys are unique,unorderd
 
 info={
     "name":"Esha",
