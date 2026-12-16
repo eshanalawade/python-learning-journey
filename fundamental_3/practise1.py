@@ -17,6 +17,8 @@ list=list1 +list2
 list.sort()
 print(list)
 
+#from given tuple creating odd and even tuple
+
 tup=(1,2,3,4,5)
 odd=()
 even=()
