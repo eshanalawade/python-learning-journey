@@ -1,3 +1,5 @@
+"""class is blue print,(like factory car making idea ) and object is instance of the class(different car model)"""
+
 class student:#class creation
     subject="python" 
     college="ABC"
